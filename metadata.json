@@ -1,0 +1,6 @@
+{
+  "name": "Which State Am I?",
+  "description": "An interactive educational guessing game about the 28 states of India featuring clues, dynamic timers, local leaderboard, and accessibility support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
