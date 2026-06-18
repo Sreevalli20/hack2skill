@@ -13,7 +13,8 @@
 5. **Typescript Strictness & Performance Optimization**: Built with 100% strict compiler flags, leveraging `useMemo` for search filters, and `React.memo` for static components.
 
 ---
-
+## Primary: https://which-state-am-i.vercel.app
+  Direct production URL: https://which-state-am-i-htf7qtl86.vercel.app 
 ## 🛠️ Step-by-Step setup
 
 Follow these instructions to configure, run, and test the application.
